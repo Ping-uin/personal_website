@@ -1,0 +1,16 @@
+body {
+    font-family: monospace;
+    background-color: black;
+    color: white;
+    padding-top: 50px;
+}
+
+.center {
+    text-align: center;
+}
+
+pre.center {
+    display: table;
+    margin: 0 auto;
+    text-align: left;
+}
