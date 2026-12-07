@@ -1,3 +1,8 @@
+:root {
+    --charmland-pink: #f25d94;
+    --charmland-yellow: #f3d250;
+}
+
 body {
     font-family: monospace;
     background-color: black;
@@ -13,4 +18,14 @@ pre.center {
     display: table;
     margin: 0 auto;
     text-align: left;
+}
+
+/* Lulsen */
+.bow {
+    color: var(--charmland-pink);
+}
+
+.beak,
+.feet {
+    color: var(--charmland-yellow);
 }
