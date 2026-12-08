@@ -1,17 +1,23 @@
 :root {
     --charmland-pink: #f25d94;
     --charmland-yellow: #f3d250;
+    --page-padding: clamp(16px, 5vw, 50px); /* min, mid, max */
 }
 
 body {
     font-family: monospace;
     background-color: black;
     color: white;
-    padding-top: 50px;
+    margin: 0;
+    padding: var(--page-padding);
 }
 
 .center {
     text-align: center;
+}
+
+header {
+    margin-bottom: 100px;
 }
 
 pre.center {
