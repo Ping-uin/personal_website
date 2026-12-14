@@ -1,37 +1,82 @@
 :root {
-    --charmland-pink: #f25d94;
-    --charmland-yellow: #f3d250;
-    --page-padding: clamp(16px, 5vw, 50px); /* min, mid, max */
+    --pink: #f25d94;
+    --yellow: #f3d250;
+    --blue: #5da9f2;
+    --grey: #666;
+}
+
+.pink {
+    color: var(--pink);
+}
+.yellow {
+    color: var(--yellow);
+}
+.blue {
+    color: var(--blue);
+}
+.grey {
+    color: var(--grey);
 }
 
 body {
     font-family: monospace;
-    background-color: black;
+    background: black;
     color: white;
     margin: 0;
-    padding: var(--page-padding);
-}
+    padding: clamp(16px, 5vw, 50px); /* Rand min 16px max 50px */
 
-.center {
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    box-sizing: border-box;
 }
 
 header {
+    text-align: center;
     margin-bottom: 100px;
 }
 
-pre.center {
+h1 {
+    font-size: 1em;
+    margin: 1em 0;
+}
+
+/* ascii art*/
+pre {
     display: table;
-    margin: 0 auto;
+    margin: 1em auto;
     text-align: left;
 }
 
-/* Lulsen */
-.bow {
-    color: var(--charmland-pink);
+header pre {
+    height: 5lh;
 }
 
-.beak,
-.feet {
-    color: var(--charmland-yellow);
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--pink);
+}
+
+body > ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 60px;
+}
+
+nav a {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    color: var(--grey);
+}
+
+footer {
+    text-align: center;
+    color: var(--grey);
+    margin-top: auto;
+    padding-top: 60px;
 }
