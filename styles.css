@@ -80,3 +80,32 @@ footer {
     margin-top: auto;
     padding-top: 60px;
 }
+
+/* impressum & datenschutz: zwei spalten, auf schmalen screens untereinander */
+.legal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(32px, 6vw, 80px);
+    align-items: start;
+}
+
+.legal h2,
+.legal h3 {
+    font-size: 1em;
+}
+
+.legal h2 {
+    color: var(--yellow);
+    margin-top: 0;
+}
+
+.legal h3 {
+    color: var(--pink);
+    margin: 1.5em 0 0.5em;
+}
+
+@media (max-width: 800px) {
+    .legal {
+        grid-template-columns: 1fr;
+    }
+}
